@@ -1,1 +1,1 @@
-© 2019 Complexity Rooms All Rights Reserved
+© 2019 Complexity Rooms. All Rights Reserved.
