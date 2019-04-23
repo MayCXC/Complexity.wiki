@@ -1,1 +1,1 @@
-
+This wiki holds my field notes on the hardware and software running in the room. It is mostly for my own usage, but it is organized to help future employees maintain the puzzles as well.
