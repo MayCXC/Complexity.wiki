@@ -1,5 +1,5 @@
 ### SPI RFID Readers, High Frequency RFID Tags
-#### Very Unreliable, Workaround Possible
+#### Very Unreliable, Reliable Workaround
 The door lock was originally implemented with four MiFare rfid card readers. Each worked well separately, but gave very unreliable readings when used together. Our initial research turned up examples of multiple readers connected to one Arduino using jumper wires, but when we used longer cables, their reliability dramatically decreased. Our tests showed at short distances, the readers could reliably share SCK, RST, MISO, MOSI, VCC, and GND connections, and use a separate SDA connections. At long distances, we could reliably use a single reader. Sadly, we could not do both. An undocumented fix allowed us to use these reliably enough at shorter distances for the fish puzzle.
 
 ### UART RFID Readers, Low Frequency RFID Tags
@@ -40,6 +40,6 @@ This anemometer worked well for detecting when a player blew on them, but while 
 #### Very reliable
 Simple piezo sensors worked far better than the wind sensors, their analog reading reliably drops to zero when they are blown on. I expected them to also pick up noise in the room, as they are normally used as acoustic sensors, but no amount of clapping and stomping had the same effect as blowing on them. Surprisingly, researching this use case online found nothing. The sensor readings slowly rise while they are powered, but they seem to top out eventually, and this has had no consequences yet.
 
-### Magnetic Door Locks, DC Relays
+### Electromagnetic Locks, Solenoid Door Locks, DC Relays
 #### Reliable
-The alignment of the magnet attachment is very finicky, but once it is in place, it holds very strong against a straight pull away from the lock. The relays reset with the Arduinos so that the room can be easily reset between sessions.
+The alignment of the magnet attachment is very finicky, but once it is in place, it holds very strong against a straight pull away from the lock. The solenoids are too weak to release a load running at 12 volts, but work well when doubled to 24. The relays are all set to active low and normally closed, so that the room can be easily reset by turning the power strips off and back on again between sessions.
