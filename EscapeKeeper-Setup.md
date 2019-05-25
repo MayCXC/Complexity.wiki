@@ -31,5 +31,5 @@ Each junior will wait for its five inputs to open in order, open the maglock for
 5. Tap REC
 6. Push button 2 for one second, the mag lock should close
 7. Release button 2, hold button 3, the next five LED buttons should light up
-8. Keep holding button 3 and tap REC
+8. Keep holding button 3 and tap REC, then release button 3
 9. Hold button 3 to save the animation, or go back to step 4 to record again
