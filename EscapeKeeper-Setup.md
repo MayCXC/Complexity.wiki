@@ -1,4 +1,4 @@
-See the [quick start guide,](https://www.frightideas.com/downloads/docs/EscapeKeeper_JR_Quick_Start_v503a.pdf)
+Also see the [quick start guide,](https://www.frightideas.com/downloads/docs/EscapeKeeper_JR_Quick_Start_v503a.pdf)
 and [the manual.](https://www.frightideas.com/downloads/docs/EscapeKeeper_Manual.pdf)
 
 Each junior is set up to connect to the next junior in link mode on output 1, a group of five LED buttons on output 2, and a 12v relay on output 3, which powers a 24v maglock. The first junior powers its its own buttons with the power terminals, the last junior does not power any buttons. Each junior is powered with in parallel with a 12v5a dc power supply.
